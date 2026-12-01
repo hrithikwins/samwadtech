@@ -1,0 +1,69 @@
+:root {
+  --background: #fbf7f6;
+  --foreground: #1c2e2e;
+  --card: #fbf7f6;
+  --card-foreground: #1c2e2e;
+  --popover: #fbf7f6;
+  --popover-foreground: #1c2e2e;
+  --primary: #1f4e5b;
+  --primary-foreground: #ffffff;
+  --secondary: #f6eeec;
+  --secondary-foreground: #1c2e2e;
+  --muted: #f0e4e2;
+  --muted-foreground: #5a4632;
+  --accent: #c98717;
+  --accent-foreground: #ffffff;
+  --destructive: #dc3545;
+  --destructive-foreground: #ffffff;
+  --success: #198754;
+  --success-foreground: #ffffff;
+  --border: #ebdcd9;
+  --input: #ebdcd9;
+  --ring: #c98717;
+  --radius: 0.5rem;
+
+  /* Grounded Teal & Pitambar Mustard */
+  --grounded-teal: #1f4e5b;
+  --grounded-teal-light: #2d6b7c;
+  --grounded-teal-dark: #153741;
+  --rain-cloud-blue: #1f4e5b;
+  --rain-cloud-blue-light: #2d6b7c;
+  --rain-cloud-blue-dark: #153741;
+  --pitambar-mustard: #c98717;
+  --pitambar-mustard-light: #e2a42f;
+  --pitambar-mustard-dark: #9e6409;
+
+  /* System-wide semantic aliases */
+  --government-blue: #1f4e5b;
+  --temple-gold: #D4AF37;
+  --heritage-brown: #5d432b;
+  --heritage-brown-light: #7d5e3f;
+  --liberty-green: #198754;
+  --charcoal: #1c2e2e;
+  --cream: #fbf7f6;
+  --warm-white: #fffcfb;
+  --book-cloth: #0d2328;
+
+  /* Typography */
+  --font-heading: "Almendra", "Tiro Devanagari Hindi", serif;
+  --font-body: "Rouge Script", "Kalam", cursive, sans-serif;
+  --font-mono: "Courier Prime", "Courier New", monospace;
+}
+
+:root:lang(en),
+html[lang^="en"],
+.locale-en {
+  --font-heading: "Almendra", serif, cursive, sans-serif;
+  --font-body: "Rouge Script", cursive, sans-serif;
+}
+
+:root:lang(hi),
+:root:lang(sa),
+html[lang^="hi"],
+html[lang^="sa"],
+.locale-hi,
+.locale-sa {
+  --font-heading: "Tiro Devanagari Hindi", serif;
+  --font-body: "Kalam", cursive, system-ui, sans-serif;
+  --font-mono: "Baloo 2", "Sofia", cursive, sans-serif;
+}

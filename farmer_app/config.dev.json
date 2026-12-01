@@ -1,0 +1,13 @@
+{
+  "USE_WEBSOCKET": "true",
+  "PHOENIX_SOCKET_URL": "ws://localhost:4000/socket",
+  "RETICULUM_SERVER": "localhost",
+  "HUB_ID": "so57d5d",
+  "API_BASE_URL": "http://localhost:4000",
+  "DB_HOST": "nyc1.hubscommunity.com",
+  "DB_PORT": "5432",
+  "DB_USER": "dharmakendra_user",
+  "DB_PASSWORD": "KendraDharmaSec372!",
+  "DB_NAME": "dharmakendradb",
+  "GOOGLE_WEB_CLIENT_ID": "1081413768485-rs8ogj713lglhbkgk9761859jprbuv2o.apps.googleusercontent.com"
+}

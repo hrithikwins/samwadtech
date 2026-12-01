@@ -1,0 +1,50 @@
+# SamwadTech (LokSangam OS) - Git Ignore Configuration
+
+# Deployment scripts, manifests, and deployment documentation
+deploy.sh
+*.sh
+**/*.sh
+k8s/
+deploy-instructions.md
+
+# Strictly ignore all Markdown files across the project
+*.md
+**/*.md
+
+# Presentations / binary decks
+*.pptx
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js & TypeScript build output
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+
+# Flutter / Dart build output & generated caches
+farmer_app/.dart_tool/
+farmer_app/build/
+farmer_app/.flutter-plugins
+farmer_app/.flutter-plugins-dependencies
+farmer_app/ios/Pods/
+farmer_app/android/.gradle/
+farmer_app/android/local.properties
+
+# Environment files
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Operating System & IDE
+.DS_Store
+*.pem
+*.log
+.vscode/
+.idea/
